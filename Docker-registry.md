@@ -162,4 +162,7 @@ srv:
 ```
 По умолчанию порт 443  
 
+```
+docker pull ${SERVER_HOST}/${REPOSITORY_NAME}:latest
+```
 
